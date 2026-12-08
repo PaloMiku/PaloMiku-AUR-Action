@@ -33,4 +33,4 @@ makepkg -si
 - [Upstream Release](https://github.com/Sidenai/sidex/releases)
 - [AUR Page](https://aur.archlinux.org/packages/sidex-bin)
 
-Last Updated: 2026-12-06 22:35:15 UTC
+Last Updated: 2026-12-08 04:45:31 UTC

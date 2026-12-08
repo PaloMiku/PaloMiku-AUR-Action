@@ -7,7 +7,7 @@
 | Field | Value |
 |-------|-------|
 | Package Name | `echomusic-appimage` |
-| Current Version | `2.3.2` |
+| Current Version | `2.3.3` |
 | Upstream Repo | [hoowhoami/EchoMusic](https://github.com/hoowhoami/EchoMusic) |
 | Release Strategy | `github_latest` |
 | AUR Page | [echomusic-appimage @ AUR](https://aur.archlinux.org/packages/echomusic-appimage) |
@@ -33,4 +33,4 @@ makepkg -si
 - [Upstream Release](https://github.com/hoowhoami/EchoMusic/releases)
 - [AUR Page](https://aur.archlinux.org/packages/echomusic-appimage)
 
-Last Updated: 2026-12-06 22:35:15 UTC
+Last Updated: 2026-12-08 04:45:31 UTC
